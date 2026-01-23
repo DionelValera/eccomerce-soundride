@@ -1,0 +1,283 @@
+export interface Product {
+  id: string
+  name: string
+  price: number
+  category: string
+  image: string
+  description: string
+  specs: string[]
+}
+
+export const categories = [
+  { id: "speakers", name: "Parlantes", icon: "speaker" },
+  { id: "amplifiers", name: "Amplificadores", icon: "zap" },
+  { id: "subwoofers", name: "Subwoofers", icon: "volume-2" },
+  { id: "accessories", name: "Accesorios", icon: "cable" },
+]
+
+export const products: Product[] = [
+  {
+    id: "1",
+    name: "Pioneer TS-A1670F",
+    price: 89,
+    category: "speakers",
+    image: "/speaker-1.jpg",
+    description: "Parlantes coaxiales de 3 vías con excelente claridad de sonido.",
+    specs: ["320W máx", '6.5"', "3 vías", "4 ohms"],
+  },
+  {
+    id: "2",
+    name: "JBL Stage A6004",
+    price: 199,
+    category: "amplifiers",
+    image: "/amplifier-1.jpg",
+    description: "Amplificador de 4 canales con diseño compacto y potente.",
+    specs: ["4x60W RMS", "Clase D", "Bridgeable", "Bass boost"],
+  },
+  {
+    id: "3",
+    name: 'Kicker CompR 12"',
+    price: 149,
+    category: "subwoofers",
+    image: "/subwoofer-1.jpg",
+    description: "Subwoofer de alto rendimiento para graves profundos.",
+    specs: ["500W RMS", '12"', "DVC", "2 ohms"],
+  },
+  {
+    id: "4",
+    name: "Rockford Fosgate R165X3",
+    price: 69,
+    category: "speakers",
+    image: "/speaker-2.jpg",
+    description: "Parlantes coaxiales de 3 vías con tweeter de seda.",
+    specs: ["180W máx", '6.5"', "3 vías", "4 ohms"],
+  },
+  {
+    id: "5",
+    name: "Skar Audio RP-800.1D",
+    price: 179,
+    category: "amplifiers",
+    image: "/amplifier-2.jpg",
+    description: "Amplificador mono clase D para subwoofers.",
+    specs: ["800W RMS", "Clase D", "Mono", "Variable LPF"],
+  },
+  {
+    id: "6",
+    name: "Alpine Type S SWS-12D4",
+    price: 129,
+    category: "subwoofers",
+    image: "/subwoofer-2.jpg",
+    description: "Subwoofer de bobina doble con excelente respuesta de graves.",
+    specs: ["600W RMS", '12"', "DVC", "4 ohms"],
+  },
+  {
+    id: "7",
+    name: "Kit de Cables 4 AWG",
+    price: 45,
+    category: "accessories",
+    image: "/cables-1.jpg",
+    description: "Kit completo de cables para instalación de amplificador.",
+    specs: ["4 AWG", "Incluye fusible", "Cable RCA", "5m longitud"],
+  },
+  {
+    id: "8",
+    name: "Capacitor 1.5 Farad",
+    price: 59,
+    category: "accessories",
+    image: "/capacitor-1.jpg",
+    description: "Capacitor de potencia con display digital.",
+    specs: ["1.5 Farad", "Display LED", "20V máx", "Indicador de voltaje"],
+  },
+  {
+    id: "9",
+    name: "Infinity Reference 6032",
+    price: 79,
+    category: "speakers",
+    image: "/speaker-3.jpg",
+    description: "Parlantes de rango completo con graves potentes.",
+    specs: ["350W máx", '6.5"', "2 vías", "4 ohms"],
+  },
+  {
+    id: "10",
+    name: "Sony XM-GTA4100",
+    price: 189,
+    category: "amplifiers",
+    image: "/amplifier-3.jpg",
+    description: "Amplificador de 4 canales con excelente pureza de sonido.",
+    specs: ["4x100W RMS", "Clase AB", "Simetría completa", "Low/High Pass"],
+  },
+  {
+    id: "11",
+    name: "Sundown Audio SA-12D2",
+    price: 159,
+    category: "subwoofers",
+    image: "/subwoofer-3.jpg",
+    description: "Subwoofer de alto rendimiento con excelente respuesta de frecuencia.",
+    specs: ["600W RMS", '12"', "DVC 2 ohms", "Bobina de cobre"],
+  },
+  {
+    id: "12",
+    name: "Kenwood KFC-1352RX",
+    price: 59,
+    category: "speakers",
+    image: "/speaker-1.jpg",
+    description: "Parlantes económicos de buena calidad de sonido.",
+    specs: ["280W máx", '5.25"', "2 vías", "4 ohms"],
+  },
+  {
+    id: "13",
+    name: "Audiopipe APMN-4960",
+    price: 169,
+    category: "amplifiers",
+    image: "/amplifier-1.jpg",
+    description: "Amplificador compacto de 4 canales ideal para sistemas integrados.",
+    specs: ["4x60W RMS", "Clase D", "Compact Design", "Input Level Control"],
+  },
+  {
+    id: "14",
+    name: 'Hertz HX250D SQ 10"',
+    price: 139,
+    category: "subwoofers",
+    image: "/subwoofer-2.jpg",
+    description: "Subwoofer premium para audio de referencia.",
+    specs: ["400W RMS", '10"', "SVC 2 ohms", "Suspensión de rollo"],
+  },
+  {
+    id: "15",
+    name: "Loom 1/0 AWG Cableado",
+    price: 55,
+    category: "accessories",
+    image: "/cables-1.jpg",
+    description: "Cable de potencia de calibre 1/0 AWG para amplificadores potentes.",
+    specs: ["1/0 AWG", "100 pies", "Cubierta resistente", "Terminales incluidas"],
+  },
+  {
+    id: "16",
+    name: "Optima Yellow Top Battery",
+    price: 189,
+    category: "accessories",
+    image: "/accessories-1.jpg",
+    description: "Batería de inicio dual con energía adicional para sistemas de audio.",
+    specs: ["50Ah", "Dual Purpose", "Resistente a vibraciones", "Garantía 3 años"],
+  },
+  {
+    id: "17",
+    name: "Cerwin-Vega XED4",
+    price: 99,
+    category: "speakers",
+    image: "/speaker-2.jpg",
+    description: "Parlantes coaxiales con energía excepcional.",
+    specs: ["400W máx", '6.5"', "2 vías", "4 ohms"],
+  },
+  {
+    id: "18",
+    name: "Crunch P1500.1",
+    price: 159,
+    category: "amplifiers",
+    image: "/amplifier-2.jpg",
+    description: "Amplificador compacto mono para subwoofers de potencia.",
+    specs: ["1500W RMS", "Clase D", "Mono compacto", "Variable LPF/HPF"],
+  },
+  {
+    id: "19",
+    name: 'Rockford Fosgate T2S1-12',
+    price: 169,
+    category: "subwoofers",
+    image: "/subwoofer-1.jpg",
+    description: "Subwoofer de caja sellada con respuesta plana.",
+    specs: ["500W RMS", '12"', "SVC 4 ohms", "Caja sellada"],
+  },
+  {
+    id: "20",
+    name: "MB Quart QM-54",
+    price: 79,
+    category: "speakers",
+    image: "/speaker-3.jpg",
+    description: "Parlantes medianos de excelente respuesta.",
+    specs: ["280W máx", '5.25"', "2 vías", "4 ohms"],
+  },
+  {
+    id: "21",
+    name: "Phoenix Gold RSD500.5",
+    price: 249,
+    category: "amplifiers",
+    image: "/amplifier-3.jpg",
+    description: "Amplificador de 5 canales de clase D profesional.",
+    specs: ["5x120W RMS", "Clase D", "Profesional", "Inputs digitales"],
+  },
+  {
+    id: "22",
+    name: 'Orion HCCA15 15"',
+    price: 229,
+    category: "subwoofers",
+    image: "/subwoofer-3.jpg",
+    description: "Subwoofer de competición con distorsión mínima.",
+    specs: ["800W RMS", '15"', "DVC 4 ohms", "Bobina de competición"],
+  },
+  {
+    id: "23",
+    name: "Kit ANL Fusible 150A",
+    price: 25,
+    category: "accessories",
+    image: "/accessories-1.jpg",
+    description: "Fusible ANL con portafusibles para amplificadores.",
+    specs: ["150A ANL", "Soporte cromado", "Resistente a corrosión", "Certificado"],
+  },
+  {
+    id: "24",
+    name: "Aislante Acústico STP",
+    price: 89,
+    category: "accessories",
+    image: "/cables-1.jpg",
+    description: "Material aislante para reducir ruido de carrocería.",
+    specs: ["10 planchas", "Auto-adhesivo", "Fácil instalación", "50x50cm"],
+  },
+  {
+    id: "25",
+    name: "CDT CL-69X",
+    price: 119,
+    category: "speakers",
+    image: "/speaker-1.jpg",
+    description: "Parlantes premium de componentes separados.",
+    specs: ["360W máx", '6x9"', "2 vías", "4 ohms"],
+  },
+  {
+    id: "26",
+    name: "Zapco ST-506D",
+    price: 199,
+    category: "amplifiers",
+    image: "/amplifier-1.jpg",
+    description: "Amplificador de 5 canales ultra compacto.",
+    specs: ["5x90W RMS", "Clase D", "Ultra compacto", "Controlable en remoto"],
+  },
+  {
+    id: "27",
+    name: 'Mtx Audio Terminator 10"',
+    price: 129,
+    category: "subwoofers",
+    image: "/subwoofer-2.jpg",
+    description: "Subwoofer en caja con rendimiento excepcional.",
+    specs: ["500W RMS", '10"', "SVC 4 ohms", "Caja pre-sellada"],
+  },
+  {
+    id: "28",
+    name: "Morel Ovation",
+    price: 109,
+    category: "speakers",
+    image: "/speaker-2.jpg",
+    description: "Parlantes de referencia con sonido limpio.",
+    specs: ["300W máx", '6.5"', "2 vías", "4 ohms"],
+  },
+]
+
+export function getProductsByCategory(category: string): Product[] {
+  return products.filter((p) => p.category === category)
+}
+
+export function getProductById(id: string): Product | undefined {
+  return products.find((p) => p.id === id)
+}
+
+export function getPopularProducts(): Product[] {
+  return products.slice(0, 4)
+}
